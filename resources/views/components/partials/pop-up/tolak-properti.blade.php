@@ -1,0 +1,14 @@
+@if ($tolak_pop_up)
+<div class="p-5 flex-col min-w-32 flex border-2 shadow-lg rounded-lg justify-center items-center fixed top-52 bg-white left-1/2 -translate-y-1/2 -translate-x-1/2 z-[999]">
+    <svg class="w-6 h-6" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M28 41.75C28.7792 41.75 29.4328 41.486 29.9608 40.958C30.4888 40.43 30.7518 39.7773 30.75 39C30.7482 38.2227 30.4842 37.57 29.958 37.042C29.4318 36.514 28.7792 36.25 28 36.25C27.2208 36.25 26.5682 36.514 26.042 37.042C25.5158 37.57 25.2518 38.2227 25.25 39C25.2482 39.7773 25.5122 40.4309 26.042 40.9607C26.5718 41.4906 27.2245 41.7537 28 41.75ZM25.25 30.75H30.75V14.25H25.25V30.75ZM28 55.5C24.1958 55.5 20.6208 54.7777 17.275 53.333C13.9292 51.8883 11.0188 49.9294 8.54375 47.4563C6.06875 44.9831 4.10984 42.0727 2.667 38.725C1.22417 35.3773 0.501837 31.8023 0.500003 28C0.49817 24.1977 1.2205 20.6227 2.667 17.275C4.1135 13.9273 6.07242 11.0169 8.54375 8.54375C11.0151 6.07058 13.9255 4.11167 17.275 2.667C20.6245 1.22233 24.1995 0.5 28 0.5C31.8005 0.5 35.3755 1.22233 38.725 2.667C42.0745 4.11167 44.9849 6.07058 47.4563 8.54375C49.9276 11.0169 51.8874 13.9273 53.3358 17.275C54.7841 20.6227 55.5055 24.1977 55.5 28C55.4945 31.8023 54.7722 35.3773 53.333 38.725C51.8938 42.0727 49.9349 44.9831 47.4563 47.4563C44.9776 49.9294 42.0672 51.8892 38.725 53.3357C35.3828 54.7822 31.8078 55.5037 28 55.5Z" fill="#D01414"/>
+        </svg>        
+    <h3 class="font-bold text-center text-lg text-primary-200">Data Ditolak!</h3>
+    <p class="text-center whitespace-nowrap">Data tidak memenuhi kriteria validasi.</p>
+    <input type="text" wire:model="pesan_penolakan" class="py-3 my-2 border px-4 w-96 block border-gray-200 rounded-lg text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600" placeholder="Masukkan alasan penolakan">
+    <div class="w-full grid grid-cols-2 gap-5">
+        <button wire:click="showTolakPropertiPopUp(false)" class="w-full mt-5 py-3 px-4 inline-flex justify-center items-center gap-x-2 text-sm font-medium border-primary-200 border-2 text-primary-200 hover:bg-gray-50 rounded-full focus:outline-none focus:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none">Batal</button>
+        <button wire:click="changeStatus('ditolak')" class="w-full mt-5 py-3 px-4 inline-flex justify-center items-center gap-x-2 text-sm font-medium border border-transparent bg-primary-200 text-white hover:bg-primary-300 rounded-full focus:outline-none focus:bg-primary-300 disabled:opacity-50 disabled:pointer-events-none">Submit</button>
+    </div>
+</div>
+@endif

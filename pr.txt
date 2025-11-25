@@ -1,0 +1,8 @@
+password no hash (done)
+input file preview (done)
+slider isi rekomendasi (done)
+jumlah tersedia masuk ke spesifikasi kamar, kamar detail (done)
+
+overkos
+- edit ganti detail (done)
+- jumlah kamar dan kamar tersedia harus/default 1 (done)

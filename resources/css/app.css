@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.multi-step-active {
+    @apply text-primary-200;
+}
